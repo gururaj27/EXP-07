@@ -113,3 +113,12 @@ First-of-its-kind AI-powered pricing contract.
 
 
 Mimics real-world price negotiations using dynamic on-chain pricing.
+
+
+Can be extended to AI oracles for real-time market data.
+
+
+Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
+
+# RESULT:
+Thus the experiment to create a smart contract that integrates AI logic for automated negotiation in decentralized commerce has been successfully completed and the output is verified.
